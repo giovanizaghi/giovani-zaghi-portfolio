@@ -3,10 +3,10 @@
 ## About Me
 
 **Giovani Zaghi**  
-Senior Full-Stack Software Engineer  
+Senior Full-Stack Engineer at Mi9 Retail  
 São Paulo, Brazil | giovanizaghinogueira@gmail.com | +55 16 99783 5826 | [LinkedIn](#)
 
-Full-stack engineer with 11+ years of experience across fintech, insurance, ERP, and mobile platforms. Specialized in building and scaling mobile and web applications using React Native, React, Angular, Node.js, and .NET. Strong focus on interactive mobile experiences, 2D animations, and UI performance optimization. Experienced in API design, CI/CD pipelines, cloud architecture (AWS/Azure), and automated testing. Passionate about mobile UI motion design and game development using Unity (2D/3D). Trilingual (PT/EN/FR) with professional experience in Brazil and Canada.
+Full-stack engineer with 11+ years of experience across fintech, retail, insurance, ERP, and mobile platforms. Specialized in building and scaling mobile and web applications using React Native, React, Angular, Node.js, and .NET. Strong focus on interactive mobile experiences, 2D animations, and UI performance optimization. Experienced in API design, CI/CD pipelines, cloud architecture (AWS/Azure), and automated testing. Passionate about mobile UI motion design and game development using Unity (2D/3D). Trilingual (PT/EN/FR) with professional experience in Brazil and Canada.
 
 ### Core Skills
 
@@ -17,6 +17,14 @@ Full-stack engineer with 11+ years of experience across fintech, insurance, ERP,
 - **Testing:** Jest, xUnit, integration/unit tests, CI quality gates
 - **Mobile:** React Native (animations, gestures, Expo), in-app payments, offline-first apps
 - **Game Dev:** Unity (2D/3D), C#, physics, animation controllers, mobile optimization
+
+---
+
+## Current Role
+
+### Senior Full-Stack Engineer — Mi9 Retail (Dec 2026 – Present)
+- **Company:** Mi9 Retail · Full-time · Fort Lauderdale, FL, USA · Remote
+- **Description:** Building cloud-native point-of-sale (POS) and retail platform capabilities for enterprise retailers — working across the full stack on web front ends, back-end services, and APIs. Mi9 Retail is a global retail-software company providing enterprise software solutions for retailers worldwide.
 
 ---
 
